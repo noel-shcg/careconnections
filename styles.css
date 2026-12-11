@@ -308,11 +308,14 @@ aside {
 }
 
 .sponsors {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1rem;
 }
 
 .sponsors article {
+    flex: 0 1 calc(25% - 0.75rem);
     padding: 1rem;
     background: white;
 }
@@ -379,8 +382,8 @@ footer {
         padding: 2.7rem 0;
     }
 
-    .sponsors {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .sponsors article {
+        flex-basis: calc(50% - 0.5rem);
     }
 
     .heart {
@@ -432,6 +435,10 @@ footer {
 
     .sponsors {
         gap: 0.6rem;
+    }
+
+    .sponsors article {
+        flex-basis: calc(50% - 0.3rem);
     }
 
     .sponsors h3 {
