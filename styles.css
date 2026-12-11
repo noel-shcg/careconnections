@@ -337,6 +337,14 @@ aside {
     object-fit: contain;
 }
 
+.logo.skills {
+    height: 75px;
+}
+
+.logo.skills img {
+    max-height: 75px;
+}
+
 .logo.shcg img {
     width: 170px;
 }
