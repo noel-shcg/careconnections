@@ -90,13 +90,6 @@ footer {
     object-fit: contain;
 }
 
-.mark img.hca-logo {
-    box-sizing: border-box;
-    padding: 0.25rem;
-    border: 5px solid white;
-    background: white;
-}
-
 .nav nav {
     display: flex;
     flex-wrap: wrap;
